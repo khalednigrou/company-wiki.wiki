@@ -11,6 +11,8 @@
 * 期限の相談
 * すぐに返信するコミュニケーション
 
+<img width="247" alt="image" src="https://github.com/user-attachments/assets/7bd42c95-4444-40aa-8e33-a48d40b26f74" />
+
 ### Backlog
 
 * 明確に担当者と期限が決まっているタスクについてのやり取り
